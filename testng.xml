@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutoHeal Test Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.autoheal.demo.utils.AutoHealSuiteListener"/>
+    </listeners>
+
+    <test name="Multi-Application Test Suite">
+        <classes>
+            <class name="com.autoheal.demo.tests.OrangeHRMLoginTest"/>
+            <class name="com.autoheal.demo.tests.OrangeHRMDashboardTest"/>
+        </classes>
+    </test>
+</suite>
+
+

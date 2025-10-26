@@ -1,0 +1,51 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Playwright
+playwright-state.json
+test-results/
+
+# Test Reports
+test-reports/
+
+# Node
+node_modules/
+package-lock.json
+
+# AutoHeal Cache and Reports
+.autoheal-cache/
+AutoHeal_*.html
+AutoHeal_*.json
+AutoHeal_*.txt
+
+# Build outputs
+*.class
+
+# Environment files
+.env
+.env.local
+
+# Personal scripts
+test-openai.bat
+fix_locators.txt
